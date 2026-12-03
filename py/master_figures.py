@@ -514,7 +514,7 @@ title_top = max(
 for ax, lbl in zip(axes5, ["a", "b", "c"]):
     pos = ax.get_position()
     fig5.text(pos.x0 - 0.045, title_top, lbl,
-              fontsize=11, fontweight="bold", color="black",
+              fontsize=14, fontweight="bold", color="black",
               va="top", ha="left", transform=fig5.transFigure)
 fig5.savefig(OUT + "fig5_distributions.pdf", dpi=300, bbox_inches="tight")
 fig5.savefig(OUT + "fig5_distributions.png", dpi=300, bbox_inches="tight")
