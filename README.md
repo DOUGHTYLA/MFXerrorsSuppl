@@ -1,6 +1,7 @@
 # MFXerrorsSuppl
 
-[![DOI](https://zenodo.org/badge/1360227155.svg)](https://doi.org/10.5281/zenodo.24766457)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766457.svg)](https://doi.org/10.5281/zenodo.24766457)
+
 
 
 This repository contains the Python code used to generate the quantitative
